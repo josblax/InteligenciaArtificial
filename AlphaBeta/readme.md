@@ -1,4 +1,4 @@
-# ✂️ Autopráctica · Poda alfa-beta
+# Autopráctica · Poda alfa-beta
 
 **Inteligencia Artificial · Clase 5 · Juegos con adversarios**
 
